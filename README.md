@@ -14,9 +14,12 @@ Me interesa convertir señales de red en información clara para entender sistem
   <a href="https://flowtrix.fimaz.uas.edu.mx/acerca-de"><img src="flowtrix-radar-link.svg" width="272" alt="Conocer FlowTrix, proyecto de monitoreo de red" /></a>
 </p>
 
-### Herramientas
+### Stack tecnológico
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/language-csharp.svg?color=%23F4EFE4" /><img src="https://api.iconify.design/mdi/language-csharp.svg?color=%23141210" height="42" alt="C#" title="C#" /></picture>
+  <img src="https://cdn.simpleicons.org/dart/141210/F4EFE4" height="42" alt="Dart" title="Dart" />
+  <img src="https://cdn.simpleicons.org/python/141210/F4EFE4" height="42" alt="Python" title="Python" />
   <img src="https://cdn.simpleicons.org/dotnet/141210/F4EFE4" height="42" alt=".NET" title=".NET" />
   <img src="https://cdn.simpleicons.org/php/141210/F4EFE4" height="42" alt="PHP" title="PHP" />
   <img src="https://cdn.simpleicons.org/javascript/141210/F4EFE4" height="42" alt="JavaScript" title="JavaScript" />
