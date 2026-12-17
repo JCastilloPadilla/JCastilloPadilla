@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title description">
+  <title id="title">José Carlos Castillo Padilla — redes, sistemas y seguridad</title>
+  <desc id="description">Portada editorial de José Carlos. FlowTrix, proyecto desarrollado en equipo, obtuvo oro en WYIIA 2026.</desc>
+  <rect width="1200" height="400" fill="#11161c"/>
+
+  <line x1="72" y1="47" x2="1128" y2="47" stroke="#e9e7df" stroke-width="2"/>
+  <text x="72" y="85" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" letter-spacing="2" fill="#f4efe4">SEÑAL</text>
+  <text x="1128" y="84" text-anchor="end" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#bbc2c4">EDICIÓN 02 · MAZATLÁN · 2026</text>
+
+  <text x="72" y="179" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-2.5" fill="#f4efe4">José Carlos</text>
+  <text x="72" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="-2.5" fill="#f4efe4">Castillo Padilla</text>
+  <text x="75" y="300" font-family="Arial, sans-serif" font-size="17" fill="#d5d9d8">Estudiante de Ingeniería en Sistemas de la Información · FIMAZ-UAS</text>
+
+  <line x1="797" y1="111" x2="797" y2="325" stroke="#5c676d" stroke-width="1"/>
+  <text x="835" y="139" font-family="Arial, sans-serif" font-size="14" fill="#bbc2c4">Proyecto principal</text>
+  <text x="835" y="191" font-family="Georgia, 'Times New Roman', serif" font-size="43" fill="#f4efe4">FlowTrix</text>
+  <text x="835" y="224" font-family="Arial, sans-serif" font-size="16" fill="#d5d9d8">Agente Windows · API · panel web</text>
+  <line x1="835" y1="250" x2="1128" y2="250" stroke="#5c676d" stroke-width="1"/>
+  <text x="835" y="278" font-family="Arial, sans-serif" font-size="14" fill="#bbc2c4">Reconocimiento del equipo</text>
+  <text x="835" y="313" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#f4efe4">Oro · WYIIA 2026</text>
+
+  <line x1="72" y1="348" x2="1128" y2="348" stroke="#e9e7df" stroke-width="1"/>
+  <text x="72" y="379" font-family="Arial, sans-serif" font-size="15" fill="#d5d9d8">Redes · Sistemas · Seguridad</text>
+  <text x="1128" y="379" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#bbc2c4">JCASTILLOPADILLA / GITHUB</text>
+</svg>

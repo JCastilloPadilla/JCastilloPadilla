@@ -1,38 +1,31 @@
 <p align="center">
-  <img src="editorial-profile.svg" width="100%" alt="José Carlos Castillo Padilla. Estudiante de Ingeniería en Sistemas de la Información en FIMAZ-UAS. Su proyecto principal es FlowTrix, una plataforma de monitoreo de red." />
+  <img src="editorial-profile-2026.svg" width="100%" alt="José Carlos Castillo Padilla, estudiante de Ingeniería en Sistemas de la Información en FIMAZ-UAS. Redes, sistemas y seguridad. FlowTrix obtuvo oro en WYIIA 2026 como proyecto de equipo." />
 </p>
 
+Me interesa convertir señales de red en información clara para entender sistemas, detectar cambios y tomar mejores decisiones.
+
+### En foco
+
+**FlowTrix** reúne la actividad de red de equipos Windows desde el arranque y la presenta en un panel para seguimiento y auditoría. Es el proyecto principal que desarrollo junto a mi equipo de FIMAZ-UAS.
+
+**Reconocimiento · 2026.** FlowTrix obtuvo medalla de oro en el [World Youth Invention and Innovation Award (WYIIA 2026)](https://porlalibreportal.com/talento-de-la-uas-conquista-doble-galardon-mundial-en-indonesia-con-innovador-proyecto-de-ciberseguridad/) mediante participación virtual.
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&duration=2500&pause=1000&size=20&color=F4EFE4&background=141210&center=true&vCenter=true&width=490&lines=%3E+Observar.+Entender.+Construir." alt="Observar. Entender. Construir. Texto animado en blanco cálido sobre negro" />
+  <a href="https://flowtrix.fimaz.uas.edu.mx/acerca-de"><img src="flowtrix-link.svg" width="344" alt="Conocer FlowTrix, proyecto de monitoreo de red" /></a>
 </p>
 
-Soy estudiante de Ingeniería en Sistemas de la Información en FIMAZ-UAS. Me interesan las redes, los sistemas, el desarrollo web y la seguridad informática. Actualmente participo en el desarrollo de **FlowTrix**, una plataforma que observa la actividad de red desde el arranque de los equipos y reúne la información en un panel para consulta y auditoría.
+### Herramientas
 
 <p align="center">
-  <a href="https://flowtrix.fimaz.uas.edu.mx/acerca-de"><img src="flowtrix-link.svg" width="344" alt="Explorar FlowTrix: proyecto de monitoreo de red" /></a>
-</p>
-
-### Herramientas y tecnologías
-
-<p align="center"><strong>Lenguajes y web</strong></p>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/html5/141210/F4EFE4" height="42" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.simpleicons.org/css/141210/F4EFE4" height="42" alt="CSS" title="CSS" />
-  <img src="https://cdn.simpleicons.org/javascript/141210/F4EFE4" height="42" alt="JavaScript" title="JavaScript" />
-  <img src="https://cdn.simpleicons.org/php/141210/F4EFE4" height="42" alt="PHP" title="PHP" />
-  <img src="https://cdn.simpleicons.org/dart/141210/F4EFE4" height="42" alt="Dart" title="Dart" />
   <img src="https://cdn.simpleicons.org/dotnet/141210/F4EFE4" height="42" alt=".NET" title=".NET" />
-</p>
-
-<p align="center"><strong>Herramientas y sistemas</strong></p>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/apache/141210/F4EFE4" height="42" alt="Apache" title="Apache" />
-  <img src="https://cdn.simpleicons.org/git/141210/F4EFE4" height="42" alt="Git" title="Git" />
-  <img src="https://cdn.simpleicons.org/github/141210/F4EFE4" height="42" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.simpleicons.org/gnubash/141210/F4EFE4" height="42" alt="Terminal" title="Terminal" />
+  <img src="https://cdn.simpleicons.org/php/141210/F4EFE4" height="42" alt="PHP" title="PHP" />
+  <img src="https://cdn.simpleicons.org/javascript/141210/F4EFE4" height="42" alt="JavaScript" title="JavaScript" />
   <img src="https://cdn.simpleicons.org/mysql/141210/F4EFE4" height="42" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.simpleicons.org/git/141210/F4EFE4" height="42" alt="Git" title="Git" />
   <img src="https://cdn.simpleicons.org/debian/141210/F4EFE4" height="42" alt="Debian" title="Debian" />
 </p>
+
+<p align="center"><a href="https://ccastillo.me/">Ver mi portafolio personal ↗</a></p>
 
 ### Contacto
 
@@ -45,5 +38,8 @@ Soy estudiante de Ingeniería en Sistemas de la Información en FIMAZ-UAS. Me in
 </p>
 
 <p align="center">
-  <img src="pacman-chase-white.svg" width="100%" alt="Pac-Man blanco avanza y se come los puntos a lo largo del perfil" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="pacman-chase-white.svg" />
+    <img src="pacman-chase-ink.svg" width="100%" alt="Pac-Man avanza y se come los puntos a lo largo del perfil" />
+  </picture>
 </p>
