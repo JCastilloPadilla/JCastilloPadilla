@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="233" height="48" viewBox="0 0 233 48" role="img" aria-label="Explorar FlowTrix">
-  <rect x=".5" y=".5" width="232" height="47" fill="#11161c" stroke="#5c676d"/>
-  <text x="14" y="30" font-family="Georgia, serif" font-size="18" fill="#f4efe4">Explorar FlowTrix</text>
-  <path d="M209 28l8-8m-8 0h8v8" fill="none" stroke="#bbc2c4" stroke-width="1.4"/>
-  <g transform="translate(151 5) scale(.54)">
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="48" viewBox="0 0 272 48" role="img" aria-label="Explorar FlowTrix">
+  <rect x=".5" y=".5" width="271" height="47" fill="#11161c" stroke="#5c676d"/>
+  <text x="60" y="30" font-family="Georgia, serif" font-size="18" fill="#f4efe4">Explorar FlowTrix</text>
+  <path d="M245 28l8-8m-8 0h8v8" fill="none" stroke="#bbc2c4" stroke-width="1.4"/>
+  <g transform="translate(10 5) scale(.54)">
     <circle cx="35" cy="35" r="32" stroke="#bbc2c4" stroke-width="2" fill="none" opacity="0.3"/>
     <circle cx="35" cy="35" r="24" stroke="#bbc2c4" stroke-width="2" fill="none" opacity="0.4"/>
     <circle cx="35" cy="35" r="16" stroke="#bbc2c4" stroke-width="2" fill="none" opacity="0.5"/>

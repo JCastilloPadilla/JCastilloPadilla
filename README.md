@@ -11,7 +11,7 @@ Me interesa convertir señales de red en información clara para entender sistem
 **Reconocimiento · 2026.** FlowTrix obtuvo medalla de oro en el [World Youth Invention and Innovation Award (WYIIA 2026)](https://porlalibreportal.com/talento-de-la-uas-conquista-doble-galardon-mundial-en-indonesia-con-innovador-proyecto-de-ciberseguridad/) mediante participación virtual.
 
 <p align="center">
-  <a href="https://flowtrix.fimaz.uas.edu.mx/acerca-de"><img src="explorar-flowtrix.svg" width="233" alt="Conocer FlowTrix, proyecto de monitoreo de red" /></a>
+  <a href="https://flowtrix.fimaz.uas.edu.mx/acerca-de"><img src="flowtrix-radar-link.svg" width="272" alt="Conocer FlowTrix, proyecto de monitoreo de red" /></a>
 </p>
 
 ### Herramientas
@@ -26,9 +26,9 @@ Me interesa convertir señales de red en información clara para entender sistem
   <img src="https://cdn.simpleicons.org/debian/141210/F4EFE4" height="42" alt="Debian" title="Debian" />
 </p>
 
-<p align="center"><a href="https://ccastillo.me/"><img src="portfolio-link.svg" width="144" alt="Ver mi portafolio personal" /></a></p>
-
 ### Contacto
+
+<p align="center"><a href="https://ccastillo.me/"><img src="portfolio-link.svg" width="144" alt="Ver mi portafolio personal" /></a></p>
 
 <p align="center">
   <a href="https://instagram.com/joseca.castillo"><img src="https://cdn.simpleicons.org/instagram/141210/F4EFE4" height="28" alt="Instagram" title="Instagram" /></a>&nbsp;&nbsp;&nbsp;
