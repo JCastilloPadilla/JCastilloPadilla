@@ -37,7 +37,7 @@ Me interesa convertir señales de red en información clara para entender sistem
   <a href="https://instagram.com/joseca.castillo"><img src="https://cdn.simpleicons.org/instagram/141210/F4EFE4" height="28" alt="Instagram" title="Instagram" /></a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:joosec29@gmail.com"><img src="https://cdn.simpleicons.org/gmail/141210/F4EFE4" height="28" alt="Correo" title="Correo" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.youtube.com/@josecarloscastillopadilla4224"><img src="https://cdn.simpleicons.org/youtube/141210/F4EFE4" height="28" alt="YouTube" title="YouTube" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/jose-carlos-castillo-padilla-9a46423bb/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/linkedin.svg?color=%23F4EFE4" /><img src="https://api.iconify.design/mdi/linkedin.svg?color=%23141210" height="28" alt="LinkedIn" title="LinkedIn" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jcastillopadilla/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/linkedin.svg?color=%23F4EFE4" /><img src="https://api.iconify.design/mdi/linkedin.svg?color=%23141210" height="28" alt="LinkedIn" title="LinkedIn" /></picture></a>&nbsp;&nbsp;&nbsp;
   <a href="https://orcid.org/0009-0002-7847-5586"><img src="https://cdn.simpleicons.org/orcid/141210/F4EFE4" height="28" alt="ORCID" title="ORCID" /></a>
 </p>
 
